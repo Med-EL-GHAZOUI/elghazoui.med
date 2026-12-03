@@ -5,7 +5,7 @@ import { useState } from "react";
 import CountUp from "react-countup";
 import { FaAngular, FaDocker, FaGitAlt, FaJava, FaPython, FaReact } from "react-icons/fa";
 import type { IconType } from "react-icons";
-import { SiDotnet, SiNestjs, SiNextdotjs, SiSpringboot } from "react-icons/si";
+import { SiDotnet, SiFlutter, SiNestjs, SiNextdotjs, SiSpringboot } from "react-icons/si";
 import { education, experiences, languages, softSkills } from "@/lib/data";
 
 import Avatar from "@/components/Avatar";
@@ -28,7 +28,7 @@ const aboutData: AboutDataItem[] = [
     title: "compétences",
     info: [
       { title: "Back-end : Java, Spring Boot, Spring Security, JPA/Hibernate, NestJS, Node.js, FastAPI, Flask, C#, .NET 9, Blazor, API REST, JWT", icons: [FaJava, SiSpringboot, SiNestjs, SiDotnet] },
-      { title: "Front-end : Angular, React, Next.js, TypeScript, JavaScript, HTML, CSS, Bootstrap, Tailwind CSS", icons: [FaAngular, FaReact, SiNextdotjs] },
+      { title: "Front-end : Angular, React, Next.js, TypeScript, JavaScript, HTML, CSS, Bootstrap, Tailwind CSS. Mobile : Flutter, Dart", icons: [FaAngular, FaReact, SiNextdotjs, SiFlutter] },
       { title: "Bases de données : SQL, PostgreSQL, MySQL, MariaDB, SQL Server, MongoDB, PL/SQL" },
       { title: "Data / IA : Python, Pandas, NumPy, TensorFlow/Keras (CNN), modèles de prédiction, OCR", icons: [FaPython] },
       { title: "Outils & méthodes : Git, GitHub Actions, Docker, Maven, Linux, Flyway, JUnit, Mockito, Postman, Swagger, UML, Odoo, Agile / Scrum", icons: [FaGitAlt, FaDocker] },

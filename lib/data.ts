@@ -13,9 +13,9 @@ export const profile = {
 
 export const expertises = [
   {
-    title: "Développement Full-Stack",
+    title: "Développement Full-Stack & Mobile",
     description:
-      "Applications web complètes avec Angular, React / Next.js et des API REST sécurisées (JWT).",
+      "Applications web complètes avec Angular, React / Next.js, API REST sécurisées (JWT) et applications mobiles avec Flutter / Dart.",
   },
   {
     title: "Back-end Java & Spring Boot",
